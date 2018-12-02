@@ -6,7 +6,7 @@ This repository is a fork of the community WRF repository, and is used by the HW
 
 [https://github.com/NCAR/HWRFdev](https://github.com/NCAR/HWRFdev) is a fork of this repository where HWRF developers create branches and coordinate their work.
 
-* How to use the latest HWRF development code
+* [How to use the latest HWRF ](https://github.com/NCAR/HWRFdev/wiki/How-to-use-the-latest-HWRF-development) development code
 
 * [How to create a new branch](https://github.com/NCAR/HWRFdev/wiki/How-to-create-a-new-branch)for your own developmenbt
 
