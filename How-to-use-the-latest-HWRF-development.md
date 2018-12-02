@@ -9,14 +9,14 @@ _**svn co https://svn-dtc-hwrf.cgd.ucar.edu/trunk**_
 
 from the sorc/ subdirectory, clone the working WRF repository using git (move the SVN copy elsewhere for now)
 
-    _**mv WRF WRF.svn**_
-    _**git clone https://github.com/NCAR/HWRFdev WRF**_
-    _**cd WRF**_
-    _**git checkout HWRF**_
+    mv WRF WRF.svn
+    git clone https://github.com/NCAR/HWRFdev WRF
+    cd WRF
+    git checkout HWRF
 
 * Create a new development branch for your work
 
-git checkout -b mybranch
+    git checkout -b mybranch
 
 this command starts from whatever code branch you're on --- so be sure to git checkout HWRF first!
 
@@ -24,4 +24,4 @@ the "-b" option tells git to create and then check out a new branch with that na
 
 4 Push your branch back to github (for backups, and so others can share/review when needed)
 
-git push -u origin mybranch
+    git push -u origin mybranch
