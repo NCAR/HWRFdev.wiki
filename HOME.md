@@ -8,7 +8,7 @@ This repository is a fork of the community WRF repository, and is used by the HW
 
 * How to use the latest HWRF development
 
-* How to create a new branch for your own development
+* [How to create a new branch](https://github.com/NCAR/HWRFdev/wiki/How-to-create-a-new-branch)
 
 * How to keep your development branch up to date with the latest HWRF
 
