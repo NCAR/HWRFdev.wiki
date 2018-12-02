@@ -1,11 +1,11 @@
 The top-level HWRF repository uses SVN externals to point to each of the component repositories.  Because github provides an SVN interface to its git repositories, this method works for WRF and WPS through git-svn.
 
-* Using the latest HWRF system
+1 Using the latest HWRF system
 When you checkout the full HWRF system, you will get the latest HWRF WRF code (and WPS, etc).
 
-_**svn co https://svn-dtc-hwrf.cgd.ucar.edu/trunk**_
+    svn co https://svn-dtc-hwrf.cgd.ucar.edu/trunk
 
-* Using git to work with (develop, test, update) the latest HWRF-WRF code
+2 Using git to work with (develop, test, update) the latest HWRF-WRF code
 
 from the sorc/ subdirectory, clone the working WRF repository using git (move the SVN copy elsewhere for now)
 
@@ -14,7 +14,7 @@ from the sorc/ subdirectory, clone the working WRF repository using git (move th
     cd WRF
     git checkout HWRF
 
-* Create a new development branch for your work
+3 Create a new development branch for your work
 
     git checkout -b mybranch
 
